@@ -1,11 +1,11 @@
 {
   "type": "module",
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@4.19.0",
   "scripts": {
     "build": "sponsorkit -w 800 --dir . && sponsorkit -w 1800 --name sponsors.wide --dir ."
   },
   "devDependencies": {
-    "@1stg/tsconfig": "^4.0.0",
+    "@1stg/tsconfig": "^5.0.0",
     "@types/node": "^26.2.0",
     "sponsorkit": "^19.0.0"
   }
